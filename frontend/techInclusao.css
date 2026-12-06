@@ -15,11 +15,105 @@ header {
 }
 
 .Logo {
-    width: 60px;
+    width: 220px;
     height: auto;
+    object-fit: contain;
 }
 .Cronometro {
     width: 60px;
     height: auto;
     margin-left: auto;
 }
+
+
+.layout {
+    display: flex;
+    min-height: calc(100vh - 100px);
+}
+
+/* Barra lateral */
+.barra-lateral {
+    width: 320px;
+    min-height: 100%;
+    background-color: #16294C;
+    border-radius: 0 70px 70px 0;
+    padding: 25px 10px;
+    transition: width 0.3s ease;
+    flex-shrink: 0;
+}
+
+/* Botão de abrir e fechar */
+.botao-menu {
+    display: block;
+    margin: 0 15px 35px auto;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Itens do menu */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.item-menu {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-height: 65px;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    white-space: nowrap;
+    border-radius: 0 12px 12px 0;
+    transition: 0.3s;
+}
+
+.icone {
+    min-width: 35px;
+    text-align: center;
+    font-size: 27px;
+}
+
+.item-menu:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Item selecionado */
+.item-menu.ativo {
+    background-color: rgba(197, 143, 157, 0.25);
+    border-left: 4px solid #C58F9D;
+    color: white;
+}
+
+/* Conteúdo ao lado */
+.conteudo {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+/* Barra recolhida */
+.barra-lateral.fechada {
+    width: 85px;
+}
+
+.barra-lateral.fechada .texto {
+    display: none;
+}
+
+.barra-lateral.fechada .item-menu {
+    justify-content: center;
+    padding: 12px 0;
+}
+
+.barra-lateral.fechada .botao-menu {
+    margin: 0 auto 35px;
+}
+
