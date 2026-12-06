@@ -6,10 +6,79 @@
     <title>TechInclusão</title>
     <link rel="stylesheet" href="techInclusao.css">
 </head>
+
 <body>
     <header>
-        <img class="Logo" src="Imagens/Logo com fundo.jpeg" alt="Logo do site">
+         <img class="Logo" src="Imagens/tecoinclusao_sem_fundo" alt="Logo TecnoInclusão">
         <img class="Cronometro" src="Imagens/Cronômetro.jpg" alt="">
     </header>
+
+
+<div class="layout">
+
+    <aside class="barra-lateral" id="barraLateral">
+
+        <button class="botao-menu" id="botaoMenu" aria-label="Recolher menu">
+            ☰
+        </button>
+
+        <nav class="menu">
+
+            <a href="#" class="item-menu">
+                <span class="icone">▤</span>
+                <span class="texto">Recursos de estudo</span>
+            </a>
+
+            <a href="#" class="item-menu">
+                <span class="icone">♙</span>
+                <span class="texto">Meu perfil</span>
+            </a>
+
+            <a href="#" class="item-menu">
+                <span class="icone">⚙</span>
+                <span class="texto">Configurações</span>
+            </a>
+
+            <a href="#" class="item-menu">
+                <span class="icone">▦</span>
+                <span class="texto">Painel</span>
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <main class="conteudo">
+        <!--Conteúdo principal do site aqui -->
+    </main>
+
+<script>
+    const barraLateral = document.getElementById("barraLateral");
+    const botaoMenu = document.getElementById("botaoMenu");
+
+    botaoMenu.addEventListener("click", function() {
+        barraLateral.classList.toggle("fechada");
+    });
+
+    const itensMenu = document.querySelectorAll(".item-menu");
+
+    itensMenu.forEach(function(item) {
+        item.addEventListener("click", function() {
+
+            itensMenu.forEach(function(opcao) {
+                opcao.classList.remove("ativo");
+            });
+
+            item.classList.add("ativo");
+
+        });
+    });
+</script>
+
+</body>
+</html>
+
+</div>
+
 </body>
 </html>
